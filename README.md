@@ -1,6 +1,6 @@
 # Weltenbrand – Die fünf Siegel
 
-Ein Open-World-Abenteuer für Android, ganz auf Deutsch. Ohne Werbung, ohne Käufe, ohne Anmeldung. Gespielt wird offline, nur die Frage nach neuen Fassungen braucht Internet.
+Ein Open-World-Abenteuer für Android, ganz auf Deutsch. Ohne Werbung und ohne Käufe. Gespielt wird offline. Internet brauchen nur die Frage nach neuen Fassungen und das freiwillige Konto.
 
 **[Neueste Fassung herunterladen (APK)](https://github.com/chris1989-sys/weltenbrand/releases/latest/download/weltenbrand.apk)**
 
@@ -20,6 +20,9 @@ Ein Open-World-Abenteuer für Android, ganz auf Deutsch. Ohne Werbung, ohne Käu
 3. Neue Fassungen meldet das Spiel im Hauptmenü. Der Spielstand bleibt erhalten.
 
 Benötigt ein 64-Bit-Android-Gerät mit Vulkan. Die APK ist rund 300 MB groß; empfohlen sind 8 GB Arbeitsspeicher.
+
+## Freiwilliges Konto
+Wer möchte, meldet sich im Hauptmenü mit E-Mail und Passwort oder mit Google an und spielt seine Helden auf mehreren Geräten weiter. Gespeichert werden die E-Mail-Adresse (bei Google nur eine Kennnummer), die Zeiten der Anmeldungen und die Helden, auf Servern von Google Firebase. Konto und Daten lassen sich jederzeit im Spiel löschen. Ohne Konto bleibt alles auf dem Gerät.
 
 ## Mitwirkende
 Modelle, Klänge, Musik und Symbole stammen überwiegend aus freien Quellen. Alle Namen und Lizenzen stehen im Spiel unter „Mitwirkende“. Erstellt mit der Godot Engine.
